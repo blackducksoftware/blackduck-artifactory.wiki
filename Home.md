@@ -2,7 +2,7 @@
 
 1. Unzip the archive into your artifactory /plugin/ directory.
 1. Inside the /properties/ directory edit the blackduck.hub properties with:
-* * Hub Url
+    * Hub Url
 * * Hub username
 * * Hub password
 * * artifactory.repos.to.search (which repos you want analyzed)
