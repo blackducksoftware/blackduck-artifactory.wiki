@@ -1,3 +1,6 @@
+## Official Documentation
+https://github.com/blackducksoftware/hubintegrations-all/blob/master/Hub_Artifactory_Plugin_v.1.0.0.pdf
+
 ## Setup
 
 1. Unzip the archive into your artifactory /plugin/ directory.
