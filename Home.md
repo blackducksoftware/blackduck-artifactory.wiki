@@ -15,7 +15,9 @@ https://github.com/blackducksoftware/hubintegrations-all/blob/master/Hub_Artifac
 
 ## Troubleshooting
 
-Controlling Plugin Log Level
+If nothing appears to be happening please modify Artifactory's plugin logging level.
+
+### Controlling Plugin Log Level
 
 The default log level for user plugins is "warn". To change a plugin log level, add the following to 
 
