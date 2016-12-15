@@ -1,7 +1,8 @@
 # 1.1.0
-* Properties file now removed and consolidated with the groovy file
-* Default behavior of scanning is dryRun=false, this will not put results in the Hub until made true.
-* A simple log file showing cron behavior added
+* Eliminated the Properties file by moving all Properties file functionality into the groovy file.
+* The default behavior of scanning is now dryRun=false. This parameter does not push the scan
+results to the Hub until the value is changed to true.
+*A new log file is added which captures the date/time stamps of all automated scans (CRON jobs).
 
 # 1.0.0
 * Initial Release
