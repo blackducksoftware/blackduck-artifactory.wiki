@@ -5,8 +5,8 @@ https://github.com/blackducksoftware/hubintegrations-all/blob/master/Hub_Artifac
 
 To install the Hub Artifactory plugin:
 1. SSH to the server hosting your Artifactory instance.
-2. Navigate to the location where you saved the Hub Artifactory zip file.
-3. Unzip and extract the zip file to a directory on the machine hosting your Artifactory installation. The
+1. Navigate to the location where you saved the Hub Artifactory zip file.
+1. Unzip and extract the zip file to a directory on the machine hosting your Artifactory installation. The
 structure of the .zip file is:
 /
 -blackDuckScanForHub.groovy
