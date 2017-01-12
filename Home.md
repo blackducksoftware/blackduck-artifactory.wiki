@@ -1,5 +1,5 @@
 ## Official Documentation
-https://github.com/blackducksoftware/hubintegrations-all/blob/master/Hub_Artifactory_Plugin_v.1.0.0.pdf
+https://github.com/blackducksoftware/hubintegrations-all/blob/master/Hub_Artifactory_Plugin_v.1.2.0.pdf
 
 ## Setup
 
