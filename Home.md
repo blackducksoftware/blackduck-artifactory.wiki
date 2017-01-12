@@ -13,25 +13,37 @@ To install the Hub Artifactory plugin:
 structure of the .zip file is:
 
 /
+
 -blackDuckScanForHub.groovy
+
 -lib
+
 /
+
 -jarFile.jar
+
 -jarFile2.jar
+
+
 4. Place the blackDuckScanForHub.groovy file in:
+
 .../path/to/your/artifactory/etc/plugins/.
+
 5. Create a lib folder in: .../path/to/your/artifactory/etc/plugins/, so that the path to
 the lib folder is: .../path/to/your/artifactory/etc/plugins/lib.
+
 6. There are approximately 12 .jar files contained within the .zip file. Place all .jar files from the
 .zip file in the lib folder you created in the previous step.
+
 7. Schedule the scans of your Artifactory repositories by configuring the CRON job in the
 blackDuckScanForHub.groovy file. This is discussed in Configuring the Scanning Schedule on
-page 8.
+page 8 of the PDF documentation.
+
 8. Restart Artifactory using the commands:
+
 l service artifactory stop
+
 l service artifactory start
-Installing, Configuring, and Using the Hub Artifactory Plugin Chapter 2: Installation Overview
-P
 
 
 
