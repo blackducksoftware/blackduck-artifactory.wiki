@@ -1,3 +1,14 @@
+#2.0.1
+* The code location link now works as expected, so that meta data in Artifactory is updated as part of
+the Scanner mode Groovy script.
+* Multiple artifacts are scanned and mapped correctly as part of the Scanner mode Groovy script.
+* Addressed an issue with the configuration wizard for the Scanner mode (--mode=configurescanner).
+* It now correctly prompts for and handles repositories to search and artifact patterns to scan.
+
+# 2.0.0
+* ARTIFACT CUTOFF DATE now accounts for invalid input.
+* New Scanner and Inspector modes.
+
 # 1.2.0
 * Added a new REST API call to enable the testing of multiple elements of the Hub Artifactory configuration.
 * Added a new REST API call to clear the REST and CLI log files.
