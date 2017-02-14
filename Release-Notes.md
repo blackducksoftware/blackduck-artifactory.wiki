@@ -3,7 +3,7 @@
 the Scanner mode Groovy script.
 * Multiple artifacts are scanned and mapped correctly as part of the Scanner mode Groovy script.
 * Addressed an issue with the configuration wizard for the Scanner mode (--mode=configurescanner).
-* Hub Artifactory now correctly prompts for and handles repositories to search and artifact patterns to scan.
+* Hub Artifactory now correctly prompts for and handles repositories to search, and artifact patterns to scan.
 
 # 2.0.0
 * ARTIFACT CUTOFF DATE now accounts for invalid input.
