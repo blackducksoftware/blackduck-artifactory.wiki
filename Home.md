@@ -61,7 +61,7 @@ ${ARTIFACTORY_HOME}/etc/logback.xml:
    `<level value="info"/>`
 `</logger>`
 
-The plugin also exposes a testing REST endpoint which can be exercised with:
+The plugin also exposes a testing REST endpoint. If your Artifactory server is available at http://ARTIFACTORY_SERVER and you have administrator credentials 'admin/password', you can try:
 ```
 curl -X GET -u admin:password "http://ARTIFACTORY_SERVER/artifactory/api/plugins/execute/testConfig"
 ```
