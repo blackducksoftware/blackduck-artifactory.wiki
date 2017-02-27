@@ -57,9 +57,11 @@ The default log level for user plugins is "warn". To change a plugin log level, 
 
 ${ARTIFACTORY_HOME}/etc/logback.xml:
 
-`<logger name="blackDuckScanForHub">`
-   `<level value="info"/>`
-`</logger>`
+```
+<logger name="com.blackducksoftware.integration.hub.artifactory.scan.blackDuckScanForHub">
+  <level value="info"/>
+</logger>
+```
 
 The plugin also exposes a testing REST endpoint. If your Artifactory server is available at http://ARTIFACTORY_SERVER and you have administrator credentials 'admin/password', you can try:
 ```
