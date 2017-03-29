@@ -1,4 +1,4 @@
-#2.0.1
+# 2.0.1
 * The code location link now works as expected, so that meta data in Artifactory is updated as part of
 the Scanner mode Groovy script.
 * Multiple artifacts are scanned and mapped correctly as part of the Scanner mode Groovy script.
