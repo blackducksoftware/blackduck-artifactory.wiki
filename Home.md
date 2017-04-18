@@ -1,7 +1,3 @@
-## Official Documentation
-[Hub Artifactory plugin version 2.1.0](https://blackducksoftware.atlassian.net/wiki/display/INTDOCS/Hub+Artifactory+Plugin)
-
-
 ## Troubleshooting
 
 If nothing appears to be happening please modify Artifactory's plugin logging level.
