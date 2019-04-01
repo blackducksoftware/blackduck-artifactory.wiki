@@ -59,13 +59,6 @@ build: Using new libraries.
 ```
 
 ```
-refactor(polaris): Polaris uses getters for connection status.
+refactor(propertyService): Renamed getters to resolve*.
 
-Related to IDETECT-1238
-```
-
-```
-refactor(npm): Renamed npm project dependencies to declared dependencies to better indicate intent.
-
-Related to IDETECT-1209
 ```
